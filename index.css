@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family:"Sunrise" ;
+    src: url(asset/fonts/SangBleu-Sunrise/SangBleu\ Sunrise.ttf);
+}
+@font-face {
+    font-family: "dm";
+    src: url(asset/fonts/dm-sans/DMSans-Regular.ttf);
+}
+.heder_logo_navbar_ctm{
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content:end;
+ margin: 0px 15px;
+}
+.nav_bar{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 500px;
+
+}
+.links{
+    font-size:16px ;
+    font-family: dm;
+    color: #000;
+    font-weight:500 ;
+    padding: 0px 25px;
+}
+.continer{
+    max-width: 1530px;
+    height: auto;
+}
+.cmt_heder_bottone{
+    font-size:14px ;
+    font-family:dm ;
+    color: #000;
+    font-weight: 500;
+    padding: 0px 25px;
+}
+.heder_cmt_bottone{
+    padding: 16px 14px;
+    background-color: rgb(189, 208, 224);
+    border-radius: 25px;
+}
+.heroic_cmt{
+    padding: 14px 16px;
+    background-color: rgb(189, 208, 224);
+    border-radius: 25px;
+}
+
+.heroic_row{
+    align-items: center;
+    justify-content: center;
+}
+.h1_heroic{
+    text-align: center;
+    justify-content: center;
+}
+.heroic_comant{
+    text-align: center;
+    justify-content: center;
+}
+.sec2_cmt_heroic{
+    text-align: center;
+    justify-content: center;
+}
+.heroic_vido_section{
+    text-align: center;
+    justify-content: center;
+    
+}
+.gif_heroic{
+ border-top-left-radius: 12px;
+ border-top-right-radius: 12px;
+}
+.heroic_h1{
+    font-size: 54px;
+    font-family:Sunrise ;
+    font-weight: 700;
+    color: #000;
+    padding-bottom: 40px;
+
+}
+.commant_heroic{
+    font-size: 16px;
+    font-family: dm;
+    font-weight: 500;
+    color: #818181;
+    margin-bottom: 50px;
+}
+.sec2_cmt_heroic{
+    margin-bottom: 70px;
+}
+.heroic{
+    background-image: url(asset/img/background_img.png);
+    padding-top: 67px;
+    border-radius: 12px;
+}
+.mid_flex_row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.col33{
+    width: 50%;
+    flex: 0 0 50%;
+    height: auto;
+}
+.mid_flex_heding{
+    font-size:50px ;
+    font-family: Sunrise;
+    font-weight:700 ;
+    color: #000;
+    padding-left: 260px;
+    margin-bottom: 62px;
+}
+.mid_img{
+    padding-left: 260px;
+}
+.mid_img_2{
+    padding-left: 101px;
+    margin-bottom: 72px;
+}
+.midflex_commant{
+    font-size:14px ;
+    font-family:dm ;
+    font-weight: 400;
+    color: #5c5c5c;
+    padding-left: 101px;
+    padding-right: 128px;
+    margin-bottom: 83px;
+}
+.cmt_midflex_bottone{
+    margin-left: 141px;
+    margin-right: 372px;
+    padding: 14px 16px;
+    background-color: rgb(189, 208, 224);
+    border-radius: 25px;
+    color: #000;
+    font-size:14px ;
+    font-family:dm ;
+    font-weight: 400;
+
+}
+a{
+    text-decoration: none;
+}
+.midflex{
+    margin-top: 150px;
+}
